@@ -1,0 +1,3 @@
+||ps5.update.playstation.net^
+||sgst.prod.dl.playstation.net^
+||gs2.ww.prod.dl.playstation.net^
